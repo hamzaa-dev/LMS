@@ -1,32 +1,34 @@
 <!DOCTYPE html>
-<!-- 
-Jampack
-Author: Hencework
-Contact: contact@hencework.com
--->
+
 <html lang="en">
+
 <head>
     <!-- Meta Tags -->
-	<meta charset="UTF-8">
+    <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jampack - Admin CRM Dashboard Template</title>
-    <meta name="description" content="A modern CRM Dashboard Template with reusable and flexible components for your SaaS web applications by hencework. Based on Bootstrap."/>
-    
-	<!-- Favicon -->
-    <link rel="shortcut icon" href= "{{ asset('assets/dist/favicon.ico') }}">
-    <link rel="icon" href= "{{ asset('assets/dist/favicon.ico ') }}" type="image/x-icon">
-	
-	<!-- Daterangepicker CSS -->
-    <link href= "{{ asset('assets/dist/vendors/daterangepicker/daterangepicker.css') }}" rel="stylesheet" type="text/css" />
+    <meta name="description"
+        content="A modern CRM Dashboard Template with reusable and flexible components for your SaaS web applications by hencework. Based on Bootstrap." />
 
-	<!-- Data Table CSS -->
-    <link href= "{{ asset('assets/dist/vendors/datatables.net-bs5/css/dataTables.bootstrap5.min.css') }}" rel="stylesheet" type="text/css" />
-    <link href= "{{ asset('assets/dist/vendors/datatables.net-responsive-bs5/css/responsive.bootstrap5.min.css') }}" rel="stylesheet" type="text/css" />
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="{{ asset('favicon.ico') }}">
+    <link rel="icon" href="{{ asset('favicon.ico') }}" type="image/x-icon">
 
-	<!-- CSS -->
-    <link href= "{{ asset('assets/dist/css/style.css') }}" rel="stylesheet" type="text/css">
+    <!-- Daterangepicker CSS -->
+    <link href="{{ asset('assets/vendors/daterangepicker/daterangepicker.css') }}" rel="stylesheet"
+        type="text/css" />
+
+    <!-- Data Table CSS -->
+    <link href="{{ asset('assets/vendors/datatables.net-bs5/css/dataTables.bootstrap5.min.css') }}"
+        rel="stylesheet" type="text/css" />
+    <link href="{{ asset('assets/vendors/datatables.net-responsive-bs5/css/responsive.bootstrap5.min.css') }}"
+        rel="stylesheet" type="text/css" />
+
+    <!-- CSS -->
+    <link href="{{ asset('assets/dist/css/style.css') }}" rel="stylesheet" type="text/css">
 </head>
+
 <body>
    	<!-- Wrapper -->
 	<div class="hk-wrapper" data-layout="vertical" data-layout-style="default" data-menu="light" data-footer="simple">
@@ -125,7 +127,7 @@ Contact: contact@hencework.com
 								<div class="media align-items-center">
 									<div class="media-head me-2">
 										<div class="avatar avatar-xs avatar-rounded">
-											<img src="{{ asset('assets/dist/img/avatar3.jpg') }}" alt="user" class="avatar-img">
+											<img src="{{asset('assets/dist/img/avatar3.jpg')}}" alt="user" class="avatar-img">
 										</div>
 									</div>
 									<div class="media-body">
@@ -149,7 +151,7 @@ Contact: contact@hencework.com
 								<div class="media align-items-center">
 									<div class="media-head me-2">
 										<div class="avatar avatar-xs avatar-rounded">
-											<img src="{{ asset('assets/dist/img/avatar4.jpg') }}" alt="user" class="avatar-img">
+											<img src="{{asset('assets/dist/img/avatar4.jpg')}}" alt="user" class="avatar-img">
 										</div>
 									</div>
 									<div class="media-body">
@@ -182,7 +184,7 @@ Contact: contact@hencework.com
 										<div class="media">
 											<div class="media-head">
 												<div class="avatar avatar-rounded avatar-sm">
-													<img src="{{ asset('assets/dist/img/avatar2.jpg') }}" alt="user" class="avatar-img">
+													<img src="{{asset('assets/dist/img/avatar2.jpg')}}" alt="user" class="avatar-img">
 												</div>
 											</div>
 											<div class="media-body">
@@ -238,7 +240,7 @@ Contact: contact@hencework.com
 										<div class="media">
 											<div class="media-head">
 												<div class="avatar avatar-sm avatar-rounded">
-													<img src="{{ asset('assets/dist/img/avatar3.jpg') }}" alt="user" class="avatar-img">
+													<img src="{{asset('assets/dist/img/avatar3.jpg')}}" alt="user" class="avatar-img">
 												</div>
 											</div>
 											<div class="media-body">
@@ -255,7 +257,7 @@ Contact: contact@hencework.com
 										<div class="media">
 											<div class="media-head">
 												<div class="avatar avatar-sm avatar-rounded">
-													<img src="{{ asset('assets/dist/img/avatar10.jpg') }}" alt="user" class="avatar-img">
+													<img src="{{asset('assets/dist/img/avatar10.jpg')}}" alt="user" class="avatar-img">
 												</div>
 											</div>
 											<div class="media-body">
@@ -298,7 +300,7 @@ Contact: contact@hencework.com
 						<div class="dropdown ps-2">
 							<a class=" dropdown-toggle no-caret" href="#" role="button" data-bs-display="static" data-bs-toggle="dropdown" data-dropdown-animation data-bs-auto-close="outside" aria-expanded="false">
 								<div class="avatar avatar-rounded avatar-xs">
-									<img src="{{ asset('assets/dist/img/avatar12.jpg') }}" alt="user" class="avatar-img">
+									<img src="{{asset('assets/dist/img/avatar12.jpg')}}" alt="user" class="avatar-img">
 								</div>
 							</a>
 							<div class="dropdown-menu dropdown-menu-end">
@@ -328,7 +330,7 @@ Contact: contact@hencework.com
 														<div class="media align-items-center mb-3">
 															<div class="media-head me-2">
 																<div class="avatar avatar-xs avatar-rounded">
-																	<img src="{{ asset('assets/dist/img/avatar12.jpg') }}" alt="user" class="avatar-img">
+																	<img src="{{asset('assets/dist/img/avatar12.jpg')}}" alt="user" class="avatar-img">
 																</div>
 															</div>
 															<div class="media-body">
@@ -377,7 +379,7 @@ Contact: contact@hencework.com
 				<span>
 					<a class="navbar-brand" href="index.html">
 						<img class="brand-img img-fluid" style="margin-left: -8px; margin-top: 8px;" src="{{ asset('assets/dist/img/logo.png') }}" alt="brand" />
-						<img class="brand-img img-fluid" src="{{ asset('assets/dist/img/just_name.png') }}" alt="brand" />
+						<img class="brand-img img-fluid" src="{{ asset('assets/dist/img/just_name.png')}}" alt="brand" />
 					</a>
 					<button class="btn btn-icon btn-rounded btn-flush-dark flush-soft-hover navbar-toggle">
 						<span class="icon">
@@ -1083,7 +1085,7 @@ Contact: contact@hencework.com
 						</button>
 					</div>
 				</div>
-				<div class="footer-copy-text">Powered by <a class="brand-link" href="#"><img src="{{ asset('assets/dist/img/logo-light.png') }}" alt="logo-brand"></a></div>
+				<div class="footer-copy-text">Powered by <a class="brand-link" href="#"><img src="{{asset('assets/dist/img/logo-light.png')}}" alt="logo-brand"></a></div>
 			</footer>
 		</div>
 		<a href="#" class="btn btn-icon btn-floating btn-primary btn-lg btn-rounded btn-popup-open">
@@ -1095,7 +1097,7 @@ Contact: contact@hencework.com
 		<!-- /Chat Popup -->
 
 		<!-- Main Content -->
-		{{-- <div class="hk-pg-wrapper">
+		<div class="hk-pg-wrapper">
 			<div class="container-xxl">
 				<!-- Page Header -->
 				<div class="hk-pg-header pg-header-wth-tab pt-7">
@@ -1280,7 +1282,7 @@ Contact: contact@hencework.com
 													<div class="media align-items-center mb-3">
 														<div class="media-head me-3">
 															<div class="avatar avatar-xxs avatar-rounded">
-																<img src="{{ asset('assets/dist/fonts/flags/4x3/us.svg') }}" alt="user" class="avatar-img">
+																<img src="dist/fonts/flags/4x3/us.svg" alt="user" class="avatar-img">
 															</div>
 														</div>
 														<div class="media-body">
@@ -1299,7 +1301,7 @@ Contact: contact@hencework.com
 													<div class="media align-items-center mb-3">
 														<div class="media-head me-3">
 															<div class="avatar avatar-xxs avatar-rounded">
-																<img src="{{ asset('assets/dist/fonts/flags/4x3/in.svg') }}" alt="user" class="avatar-img">
+																<img src="dist/fonts/flags/4x3/in.svg" alt="user" class="avatar-img">
 															</div>
 														</div>
 														<div class="media-body">
@@ -1318,7 +1320,7 @@ Contact: contact@hencework.com
 													<div class="media align-items-center mb-3">
 														<div class="media-head me-3">
 															<div class="avatar avatar-xxs avatar-rounded">
-																<img src="{{ asset('assets/dist/fonts/flags/4x3/gb.svg') }}" alt="user" class="avatar-img">
+																<img src="dist/fonts/flags/4x3/gb.svg" alt="user" class="avatar-img">
 															</div>
 														</div>
 														<div class="media-body">
@@ -1337,7 +1339,7 @@ Contact: contact@hencework.com
 													<div class="media align-items-center mb-3">
 														<div class="media-head me-3">
 															<div class="avatar avatar-xxs avatar-rounded">
-																<img src="{{ asset('assets/dist/fonts/flags/4x3/au.svg') }}" alt="user" class="avatar-img">
+																<img src="dist/fonts/flags/4x3/au.svg" alt="user" class="avatar-img">
 															</div>
 														</div>
 														<div class="media-body">
@@ -1356,7 +1358,7 @@ Contact: contact@hencework.com
 													<div class="media align-items-center">
 														<div class="media-head me-3">
 															<div class="avatar avatar-xxs avatar-rounded">
-																<img src="{{ asset('assets/dist/fonts/flags/4x3/ca.svg') }}" alt="user" class="avatar-img">
+																<img src="dist/fonts/flags/4x3/ca.svg" alt="user" class="avatar-img">
 															</div>
 														</div>
 														<div class="media-body">
@@ -1415,7 +1417,7 @@ Contact: contact@hencework.com
 																<div class="media align-items-center">
 																	<div class="media-head me-2">
 																		<div class="avatar avatar-xs avatar-rounded">
-																			<img src="{{ asset('assets/dist/img/logo-avatar-1.png') }}" alt="user" class="avatar-img">
+																			<img src="{{asset('assets/dist/img/logo-avatar-1.png')}}" alt="user" class="avatar-img">
 																		</div>
 																	</div>
 																	<div class="media-body">
@@ -1453,7 +1455,7 @@ Contact: contact@hencework.com
 																<div class="media align-items-center">
 																	<div class="media-head me-2">
 																		<div class="avatar avatar-xs avatar-rounded">
-																			<img src="{{ asset('assets/dist/img/logo-avatar-2.png') }}" alt="user" class="avatar-img">
+																			<img src="{{asset('assets/dist/img/logo-avatar-2.png')}}" alt="user" class="avatar-img">
 																		</div>
 																	</div>
 																	<div class="media-body">
@@ -1492,7 +1494,7 @@ Contact: contact@hencework.com
 																<div class="media align-items-center">
 																	<div class="media-head me-2">
 																		<div class="avatar avatar-xs avatar-rounded">
-																			<img src="{{ asset('assets/dist/img/logo-avatar-3.png') }}" alt="user" class="avatar-img">
+																			<img src="{{asset('assets/dist/img/logo-avatar-3.png')}}" alt="user" class="avatar-img">
 																		</div>
 																	</div>
 																	<div class="media-body">
@@ -1531,7 +1533,7 @@ Contact: contact@hencework.com
 																<div class="media align-items-center">
 																	<div class="media-head me-2">
 																		<div class="avatar avatar-xs avatar-rounded">
-																			<img src="{{ asset('assets/dist/img/logo-avatar-4.png') }}" alt="user" class="avatar-img">
+																			<img src="{{asset('assets/dist/img/logo-avatar-4.png')}}" alt="user" class="avatar-img">
 																		</div>
 																	</div>
 																	<div class="media-body">
@@ -1568,7 +1570,7 @@ Contact: contact@hencework.com
 																<div class="media align-items-center">
 																	<div class="media-head me-2">
 																		<div class="avatar avatar-xs avatar-rounded">
-																			<img src="{{ asset('assets/dist/img/logo-avatar-5.png') }}" alt="user" class="avatar-img">
+																			<img src="{{asset('assets/dist/img/logo-avatar-5.png')}}" alt="user" class="avatar-img">
 																		</div>
 																	</div>
 																	<div class="media-body">
@@ -1607,7 +1609,7 @@ Contact: contact@hencework.com
 																<div class="media align-items-center">
 																	<div class="media-head me-2">
 																		<div class="avatar avatar-xs avatar-rounded">
-																			<img src="{{ asset('assets/dist/img/logo-avatar-6.png') }}" alt="user" class="avatar-img">
+																			<img src="{{asset('assets/dist/img/logo-avatar-6.png')}}" alt="user" class="avatar-img">
 																		</div>
 																	</div>
 																	<div class="media-body">
@@ -1666,55 +1668,57 @@ Contact: contact@hencework.com
             </div>
             <!-- / Page Footer -->
 
-		</div> --}}
+		</div>
 		<!-- /Main Content -->
 	</div>
     <!-- /Wrapper -->
 
-	<!-- jQuery -->
-	<script src="https://unpkg.com/feather-icons"></script>
 
-    <script src="{{ asset('assets/dist/vendors/jquery/dist/jquery.min.js') }}"></script>
+       <!-- jQuery -->
+        <script src="https://unpkg.com/feather-icons"></script>
 
-    <!-- Bootstrap Core JS -->
-   	<script src="{{ asset('assets/dist/vendors/bootstrap/dist/js/bootstrap.bundle.min.js') }}"></script>
+        <script src="{{ asset('assets/vendors/jquery/dist/jquery.min.js') }}"></script>
 
-    <!-- FeatherIcons JS -->
-    <script src="{{ asset('assets/dist/js/feather.min.js') }}"></script>
+        <!-- Bootstrap Core JS -->
+        <script src="{{ asset('assets/vendors/bootstrap/dist/js/bootstrap.bundle.min.js') }}"></script>
 
-    <!-- Fancy Dropdown JS -->
-    <script src="{{ asset('assets/dist/js/dropdown-bootstrap-extended.js') }}"></script>
+        <!-- FeatherIcons JS -->
+        <script src="{{ asset('assets/dist/js/feather.min.js') }}"></script>
 
-	<!-- Simplebar JS -->
-	<script src="{{ asset('assets/dist/vendors/simplebar/dist/simplebar.min.js') }}"></script>
-	
-	<!-- Data Table JS -->
-    <script src="{{ asset('assets/dist/vendors/datatables.net/js/jquery.dataTables.min.js') }}"></script>
-    <script src="{{ asset('assets/dist/vendors/datatables.net-bs5/js/dataTables.bootstrap5.min.js') }}"></script>
-	<script src="{{ asset('assets/dist/vendors/datatables.net-select/js/dataTables.select.min.js') }}"></script>
+        <!-- Fancy Dropdown JS -->
+        <script src="{{ asset('assets/dist/js/dropdown-bootstrap-extended.js') }}"></script>
 
-	<!-- Daterangepicker JS -->
-    <script src="{{ asset('assets/dist/vendors/moment/min/moment.min.js') }}"></script>
-	<script src="{{ asset('assets/dist/vendors/daterangepicker/daterangepicker.js') }}"></script>
-	<script src="{{ asset('assets/dist/js/daterangepicker-data.js') }}"></script>
+        <!-- Simplebar JS -->
+        <script src="{{ asset('assets/vendors/simplebar/dist/simplebar.min.js') }}"></script>
 
-	<!-- Amcharts Maps JS -->
-	<script src="{{ asset('assets/dist/vendors/@amcharts/amcharts4/core.js') }}"></script>
-	<script src="{{ asset('assets/dist/vendors/@amcharts/amcharts4/maps.js') }}"></script>
-	<script src="{{ asset('assets/dist/vendors/@amcharts/amcharts4-geodata/worldLow.js') }}"></script>
-	<script src="{{ asset('assets/dist/vendors/@amcharts/amcharts4-geodata/worldHigh.js') }}"></script>
-	<script src="{{ asset('assets/dist/vendors/@amcharts/amcharts4/themes/animated.js') }}"></script>
+        <!-- Data Table JS -->
+        <script src="{{ asset('assets/vendors/datatables.net/js/jquery.dataTables.min.js') }}"></script>
+        <script src="{{ asset('assets/vendors/datatables.net-bs5/js/dataTables.bootstrap5.min.js') }}"></script>
+        <script src="{{ asset('assets/vendors/datatables.net-select/js/dataTables.select.min.js') }}"></script>
 
-	<!-- Apex JS -->
-	<script src="{{ asset('assets/dist/vendors/apexcharts/dist/apexcharts.min.js') }}"></script>
+        <!-- Daterangepicker JS -->
+        <script src="{{ asset('assets/vendors/moment/min/moment.min.js') }}"></script>
+        <script src="{{ asset('assets/vendors/daterangepicker/daterangepicker.js') }}"></script>
+        <script src="{{ asset('assets/dist/js/daterangepicker-data.js') }}"></script>
 
-	<!-- Init JS -->
-	<script src="{{ asset('assets/dist/js/init.js') }}"></script>
-	<script src="{{ asset('assets/dist/js/chips-init.js') }}"></script>
-	<script src="{{ asset('assets/dist/js/dashboard-data.js') }}"></script>
+        <!-- Amcharts Maps JS -->
+        <script src="{{ asset('assets/vendors/@amcharts/amcharts4/core.js') }}"></script>
+        <script src="{{ asset('assets/vendors/@amcharts/amcharts4/maps.js') }}"></script>
+        <script src="{{ asset('assets/vendors/@amcharts/amcharts4-geodata/worldLow.js') }}"></script>
+        <script src="{{ asset('assets/vendors/@amcharts/amcharts4-geodata/worldHigh.js') }}"></script>
+        <script src="{{ asset('assets/vendors/@amcharts/amcharts4/themes/animated.js') }}"></script>
 
-	<script>
-    feather.replace();
-	</script>
+        <!-- Apex JS -->
+        <script src="{{ asset('assets/vendors/apexcharts/dist/apexcharts.min.js') }}"></script>
+
+        <!-- Init JS -->
+        <script src="{{ asset('assets/dist/js/init.js') }}"></script>
+        <script src="{{ asset('assets/dist/js/chips-init.js') }}"></script>
+        <script src="{{ asset('assets/dist/js/dashboard-data.js') }}"></script>
+
+        <script>
+            feather.replace();
+        </script>
 </body>
+
 </html>
