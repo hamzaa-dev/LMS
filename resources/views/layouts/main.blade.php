@@ -12,8 +12,8 @@
         content="A modern CRM Dashboard Template with reusable and flexible components for your SaaS web applications by hencework. Based on Bootstrap." />
 
     <!-- Favicon -->
-    <link rel="shortcut icon" href="{{ asset('favicon.ico') }}">
-    <link rel="icon" href="{{ asset('favicon.ico') }}" type="image/x-icon">
+    <link rel="shortcut icon" href="{{ asset('assets/dist/img/logo.png') }}">
+    <link rel="icon" href="{{ asset('assets/dist/img/logo.png') }}" type="image/x-icon">
 
     <!-- Daterangepicker CSS -->
     <link href="{{ asset('assets/vendors/daterangepicker/daterangepicker.css') }}" rel="stylesheet" type="text/css" />
@@ -39,9 +39,9 @@
         <!-- Main Content -->
         <div class="hk-pg-wrapper">
 
-
-
-
+            @yield('students.dashboard')
+            @yield('teachers.dashboard')
+            @yield('admin.dashboard')
 
             @include('layouts.footer')
         </div>

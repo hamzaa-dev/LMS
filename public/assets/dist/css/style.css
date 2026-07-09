@@ -91011,5 +91011,109 @@ Project:	Jampack
     height: calc(100vh - 65px);
   }
 }
+.campus-login-right {
+    background: linear-gradient(135deg, #F8FCFF 0%, #EEF6FB 45%, #F6FBFF 100%);
+    min-height: 100vh;
+    overflow: hidden;
+}
 
+.campus-login-right::before {
+    content: "";
+    position: absolute;
+    top: -160px;
+    right: -160px;
+    width: 420px;
+    height: 420px;
+    background: rgba(224, 240, 249, 0.65);
+    border-radius: 50%;
+}
+
+.campus-login-right::after {
+    content: "";
+    position: absolute;
+    bottom: -170px;
+    left: -170px;
+    width: 430px;
+    height: 430px;
+    background: rgba(224, 240, 249, 0.55);
+    border-radius: 50%;
+}
+
+.campus-login-right .auth-content {
+    position: relative;
+    z-index: 2;
+}
+
+.campus-heading {
+    font-size: 36px;
+    font-weight: 700;
+    color: #152235;
+    line-height: 1.25;
+}
+
+.campus-heading span {
+    color: #008A95;
+}
+
+.campus-subtext {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #5E6B7A;
+    margin-bottom: 0;
+}
+
+.campus-main-logo {
+    width: 360px;
+    max-width: 100%;
+    height: auto;
+}
+
+.campus-features {
+    display: flex;
+    justify-content: center;
+    gap: 55px;
+    align-items: center;
+}
+
+.feature-item {
+    text-align: center;
+}
+
+.feature-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #EAF8FA 0%, #DDF1F5 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 12px;
+    box-shadow: 0 8px 20px rgba(0, 138, 149, 0.08);
+}
+
+.feature-icon svg {
+    width: 23px;
+    height: 23px;
+    color: #008A95;
+    stroke-width: 2;
+}
+
+.feature-item p {
+    font-size: 12px;
+    color: #1F2937;
+    margin: 0;
+}
+.map {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+#map {
+    width: 170px;
+    height: 100px;
+    margin-right: 16px;
+    margin-top: 50px;
+    border:8px; 
+}
 /*# sourceMappingURL=style.css.map */

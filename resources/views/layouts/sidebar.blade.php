@@ -540,13 +540,13 @@
 							</li>
 						</ul>
 					</div>
-					<div class="callout card card-flush bg-orange-light-5 text-center mt-5 w-220p mx-auto">
+					{{-- <div class="callout card card-flush bg-orange-light-5 text-center mt-5 w-220p mx-auto">
 						<div class="card-body">
 							<h5 class="h5">Quickly Build Applications</h5>
 							<p class="p-sm card-text">Exclusively for webapps Based on Bootstrap</p>
 							<a href="https://nubra-ui.hencework.com/" target="_blank" class="btn btn-primary btn-block">Go Nubra-UI</a>
 						</div>
-					</div>
+					</div> --}}
 				</div>
 			</div>
 			<!-- /Main Menu -->
