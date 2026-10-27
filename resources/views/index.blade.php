@@ -78,8 +78,7 @@ Contact: contact@hencework.com
                                                     </div>
                                                 </div>
                                             </div>
-                                            <button type="submit"
-                                                class="btn btn-primary btn-uppercase btn-block">Login</button>
+                                            <button type="submit" id="loginBtn" class="btn btn-primary btn-uppercase btn-block">Login</button>
                                             {{-- <p class="p-xs mt-2 text-center"><a href="#"><u>Create new
                                                         account</u></a></p> --}}
 
@@ -165,11 +164,18 @@ Contact: contact@hencework.com
             e.preventDefault();
             // console.log('aaaaaaaaa');
             // let formData = new FormData(this);
+            
             $.ajax({
                 url: "/api/login",
                 type: "POST",
                 data: $(this).serialize(),
 
+                beforeSend: function(){
+                    $('#loginBtn')
+                    .prop('disabled',true)
+                    .html('logging in..')
+                    console.log('before send');  
+                },
                 success: function (response) {
                     console.log(response);
                     window.location.href = response.redirect;
@@ -177,14 +183,20 @@ Contact: contact@hencework.com
                 error: function (xhr) {
                     console.log(xhr.status);
                     console.log(xhr.responseJSON);
-                }
+                },
+                complete: function () {
+                $('#loginBtn')
+                .prop('disabled', false)
+                .html('Login');
+
+        }
 
             });
         });
 
     </script>
 
-    <script>
+    {{-- <script>
         function initMap() {
             const location = {
                 lat: 24.815648399853437,
@@ -202,10 +214,10 @@ Contact: contact@hencework.com
                 title: "My Location"
             });
         }
-    </script>
-    <script async defer
+    </script> --}}
+    {{-- <script async defer
         src="https://maps.googleapis.com/maps/api/js?key={{ config('services.google_maps.api_key') }}&callback=initMap">
-        </script>
+        </script> --}}
     <!-- jQuery -->
     <script src="{{ asset('assets/vendors/jquery/dist/jquery.min.js')}}"></script>
 

@@ -14,7 +14,7 @@ class Authcontroller extends Controller
     }
     public function signin(Request $request)
     {
-        // dd($request->all());
+        // dd($request->all());     
         $credentials = $request->validate([
             'email' => ['required', 'email'],
             'password' => ['required']
